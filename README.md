@@ -8,7 +8,7 @@ I build backend tools, data pipelines and automation in Python, and I like probl
 - **[GreenShift](https://github.com/Greenshift-490/Greenshift)**: carbon-aware job scheduler; cut simulated CO2 10–16% vs. FIFO on real CAISO grid data with zero missed deadlines
 - **[Minimum s-t Cut with Cut Queries](https://github.com/artyomsimitianCSUN/mincut-cut-query-demo)**: study and partial implementation of a SODA 2026 algorithm
 - **[Sorting Visualizer](https://github.com/ArtyomSimitian/sorting-visualizer)**: React + TypeScript, live at [sortingvisualizer.com](https://sortingvisualizer.com)
-- **CPython**: 2 documentation PRs under review
+- **CPython**: 1 merged documentation PR ([python/cpython#161268](https://github.com/python/cpython/pull/161268)), 1 test fix PR under review ([python/cpython#161277](https://github.com/python/cpython/pull/161277))
 
 Python · SQL · TypeScript · Playwright · pytest
 
